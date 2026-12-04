@@ -1,20 +1,4 @@
-#OS / editor
-.DS_Store
-.vscode/
-.idea/
+api/.venv/
+api/.env
 
-#Python
-__pycache__/
-*.py[oc]
-.ipynb_checkpoints/
-
-#secrets
-.env
-
-#Node (web)
-node_modules/
-.next/
-
-#Local experiments (Jupyter notebooks, scratch code)
-/notebooks/
-/playground/
+notebooks/
