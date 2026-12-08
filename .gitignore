@@ -2,3 +2,5 @@ api/.venv/
 api/.env
 
 notebooks/
+
+.claude/
